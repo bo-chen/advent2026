@@ -71,12 +71,12 @@ def ncoord():
         if len(cs) == 2:
             corners.append(n)
 
-    ntodista = bfs([corners[0]], set(), {}, 0)
+    ntodista = bfs([corners[0]], set(), {}, 1)
     ntodistb = {}
-    if ntodista[corners[1]] == w - 2:
-        ntodistb = bfs([corners[1]], set(), {}, 0)
-    elif ntodista[corners[2]] == w - 2:
-        ntodistb = bfs([corners[2]], set(), {}, 0)
+    if ntodista[corners[1]] == w - 1:
+        ntodistb = bfs([corners[1]], set(), {}, 1)
+    elif ntodista[corners[2]] == w - 1:
+        ntodistb = bfs([corners[2]], set(), {}, 1)
     else:
         raise "Problem"
 
